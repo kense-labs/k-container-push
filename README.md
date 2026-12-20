@@ -1,6 +1,6 @@
 # k-container-push
 
-K0978 · 镜像推送计划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0978 · 镜像推送计划 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 OCI 镜像推送计划器，跳过远端已存在层（位掩码去重），按层先于 manifest 顺序规划上传字节数并强制仓库名与引用合法性。
 
@@ -11,7 +11,7 @@ OCI 镜像推送计划器，跳过远端已存在层（位掩码去重），按�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import container_push;`：
 
 ```sh
-k add kense-labs/k-container-push --version "^0.1.0"
+k add kense-labs/k-container-push --version "^0.1.1"
 k lock
 k audit
 ```
