@@ -1,4 +1,4 @@
-namespace core;
+namespace container_push_core;
 
 import std;
 

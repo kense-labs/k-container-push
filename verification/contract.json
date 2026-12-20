@@ -2,7 +2,7 @@
   "scope": "OCI 镜像推送计划器，跳过远端已存在层（位掩码去重），按层先于 manifest 顺序规划上传字节数并强制仓库名与引用合法性。",
   "domain": "层数 0..4、远端已存在层掩码 0..7 与引用合法性共 32 组推送规划验证。",
   "mutant": [
-    "        if !core::is_present(remote_mask, i) {",
-    "        if core::is_present(remote_mask, i) {"
+    "        if !container_push_core::is_present(remote_mask, i) {",
+    "        if container_push_core::is_present(remote_mask, i) {"
   ]
 }
