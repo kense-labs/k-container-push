@@ -12,14 +12,14 @@ struct PushPlan {
     manifest_last:    bool = false,
 }
 
-fn push_diagnostic(rc: i64) -> const u8[:] {
+inline fn push_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_image_reference"; }
     if rc == 2 { return "invalid_layer_spec"; }
     return "unknown_error";
 }
 
-fn plan_push(repo_ref: const u8[:], layer_count: i64, layer_sizes: const i64[:], remote_mask: i64) -> PushPlan {
+inline fn plan_push(repo_ref: const u8[:], layer_count: i64, layer_sizes: const i64[:], remote_mask: i64) -> PushPlan {
     if repo_ref.len == 0 || !container_push_core::has_colon(repo_ref) {
         return PushPlan { ok: false, rc: 1, .. };
     }
